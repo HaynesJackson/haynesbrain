@@ -72,7 +72,7 @@ function Contact () {
     }   
 
     return (
-        <div className="flex items-center justify-center min-h-[calc(100vh-4rem)]">
+        <div className="flex fade-down items-center justify-center min-h-[calc(100vh-4rem)]">
             <form className="flex flex-col gap-1 max-w-xl max-h-xl my-auto mx-auto text-lg text-gray-300 bg-[rgba(10,_10,_10,_0.8)] p-9" onSubmit={handleSubmit}>
                 <fieldset className="space-y-9 justify-center">
                     <legend className="text-3xl">Contact Me!</legend>

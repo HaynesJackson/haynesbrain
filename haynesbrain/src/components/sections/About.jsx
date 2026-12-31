@@ -21,7 +21,7 @@ function About () {
             <h2 className="pt-15 px-10 md:px-20">About</h2>
             <div className="text-left mx-10 md:mx-70"> 
                 <p className="m-5 text-xl" >I have been at <span className="text-[#D95D39]">Oregon State University</span> for 3 years now, and I have been loving the experiences that come with it. I first became interested in computer science when I took a cybersecurity boot camp at the <span className="text-green-400">University</span> of <span className="text-yellow-300">Oregon</span>. Ever since then, the learning of complex problem solving, programming, and creativity have been fun, challenging and interesting to me. </p>
-                <p className="m-5 text-xl">Below is my timeline at Oregon State University, to share about my life and give others a view into what it means to be a student.</p>
+                <p className="m-5 text-xl">Below is my timeline at Oregon State University, to share about my life and give others a view into what it means to be a beaver!</p>
             </div>
             <Timeline events={timelineEvents} />
         </div>
